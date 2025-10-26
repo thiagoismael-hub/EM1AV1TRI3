@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AV1 1st Year - Review Key</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9; /* Light lavender background */
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        header {
+            background-color: #6a1b9a; /* Deep Purple */
+            color: white;
+            padding: 20px 30px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        .section {
+            padding: 25px 30px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .section:last-child {
+            border-bottom: none;
+        }
+        h2 {
+            font-size: 1.5em;
+            color: #6a1b9a; /* Deep Purple */
+            border-bottom: 2px solid #c2185b; /* Magenta */
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+        .question-block {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #fafafa;
+        }
+        .question-text {
+            font-size: 1.05em;
+            font-weight: 500;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+        
+        /* === Multiple Choice Styles === */
+        .options-list {
+            list-style-type: lower-alpha; /* a, b, c, d */
+            padding-left: 30px;
+            margin: 10px 0;
+        }
+        .options-list li {
+            padding: 8px;
+            margin: 4px 0;
+            border-radius: 5px;
+            border: 1px solid transparent;
+            transition: all 0.2s ease-in-out;
+        }
+        .options-list.revealed .correct-option {
+            background-color: #fffde7; /* Light Yellow */
+            border-color: #f9a825; /* Gold */
+            font-weight: bold;
+        }
+
+        /* === Subjective Answer Reveal Styles === */
+        .answer {
+            display: none; /* Hidden by default */
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #fffde7; /* Light Yellow */
+            border: 1px solid #f9a825; /* Gold */
+            border-radius: 5px;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        .original-sentence, .article-box {
+            font-size: 1.05em;
+            font-style: italic;
+            color: #555;
+            background-color: #f0f0f0;
+            padding: 12px 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+        .article-box {
+            font-style: normal;
+        }
+        
+        /* === One-by-one Reveal Styles === */
+        .question-line {
+            font-size: 1.05em;
+            line-height: 1.9; 
+            margin-bottom: 14px;
+        }
+        .gap {
+            font-weight: bold;
+            color: #555;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            padding: 0 10px;
+        }
+        .inline-answer {
+            display: none;
+            font-weight: bold;
+            color: #e65100; /* Dark Orange */
+            background-color: #fffde7; /* Light Yellow */
+            padding: 3px 6px;
+            border-radius: 4px;
+            margin-left: 5px;
+            border: 1px solid #f9a825; /* Gold */
+        }
+        .word-bank {
+            font-family: Arial, sans-serif;
+            background-color: #eee;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            line-height: 1.8;
+            font-size: 0.95em;
+            border: 1px solid #ddd;
+            column-count: 2; /* Split word bank into two columns */
+        }
+        
+        /* === Button Styles === */
+        button {
+            background-color: #c2185b; /* Magenta */
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+        button:hover {
+            background-color: #880e4f; /* Darker Magenta */
+        }
+        button.inline-btn {
+            padding: 4px 10px;
+            font-size: 0.8em;
+            margin-left: 5px;
+            margin-right: 2px;
+            font-weight: normal;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>AV1 REGULAR - 1st High School</h1>
+        </header>
+
+        <div class="section">
+            <h2>Reading (Questions 1-3)</h2>
+
+            <div class="article-box">
+                <b>TEXT I - How long can you expect to live?</b>
+                <br><br>
+                Life expectancy, the number of years people generally live, has changed considerably over time. For example, if you were a male child born in the UK a thousand years ago, in the Middle Ages, you might expect to live to be about 31 years old. In 1998, it would be 76, and today it is almost 80 for men, and over 83 for women. Medical advances, better nutrition, and the development of technology are all part of the reason for these changes.
+                <br><br>
+                However, there are still some mysteries about life expectancy, such as why life expectancy is different for men and women. Girls born today will live, on average, nearly four years longer than boys, but we still can't be certain of the reason why this is so. Historically, scientists assumed that this was because men worked jobs that were more physical and dangerous. Another theory was that men were less likely to develop healthy habits, but neither of these theories is easy to prove. A far more probable explanation concerns evolution and our hormones. The male hormone, testosterone, may cause men to "burn out" slightly faster than women. And women also benefit from the healing qualities of estrogen, the female hormone. Estrogen gets rid of poisonous chemicals in the body naturally.
+                <br><br>
+                Life expectancy is also affected by geographical location. According to the CIA World Factbook, Monaco is the country with the world's highest life expectancy at 89.5 years. Singapore and Japan are in second place at 85 years. According to the CIA's rankings, the UK has the 35th highest life expectancy, ranking lower than countries like Iceland, the Netherlands, and New Zealand. Countries at the low end of the list tend to be those that have wars or are very poor. The African country of Chad has the lowest life expectancy in the world, at just over 50.
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">Question 1: CHOOSE the right option</div>
+                
+                <div class="question-text">1. How does the writer support the information that life expectancy has changed over the years?</div>
+                <ol class="options-list" id="q1_1_list">
+                    <li>The writer cites the CIA World Factbook.</li>
+                    <li>The writer mentions that life expectancy is different for men and women.</li>
+                    <li class="correct-option">The writer provides specific data for men in the UK from different time periods.</li>
+                    <li>The writer discusses the role of technology in increasing life expectancy.</li>
+                </ol>
+                <button onclick="toggleHighlight('q1_1_list', this)">Show Answer</button>
+            </div>
+
+            <div class="question-block">
+                <div class="question-text">2. What does the writer think is a more probable reason for women living longer than men?</div>
+                <ol class="options-list" id="q1_2_list">
+                    <li>Women are less likely to work in physically demanding or dangerous jobs.</li>
+                    <li>Women are more likely to adopt healthy habits than men.</li>
+                    <li>Most men usually develop chronic illnesses.</li>
+                    <li class="correct-option">The difference is due to the effects of hormones, specifically testosterone and estrogen.</li>
+                </ol>
+                <button onclick="toggleHighlight('q1_2_list', this)">Show Answer</button>
+            </div>
+
+            <div class="question-block">
+                <div class="question-text">3. What reference does the writer give for the rankings she mentions?</div>
+                <ol class="options-list" id="q1_3_list">
+                    <li>She doesn't give any reference.</li>
+                    <li>She gives the World Health Organization as a reference.</li>
+                    <li class="correct-option">She references the CIA World Factbook.</li>
+                    <li>She references her own research on the topic.</li>
+                </ol>
+                <button onclick="toggleHighlight('q1_3_list', this)">Show Answer</button>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">Question 2: Circle TRUE or FALSE</div>
+                
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">1. People lived fewer years in the Middle Ages.</div>
+                    <ol class="options-list" id="q2_1_list">
+                        <li class="correct-option">TRUE</li>
+                        <li>FALSE</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q2_1_list', this)">Show Answer</button>
+                </div>
+
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">2. Most countries in North America have a life expectancy above 76 years.</div>
+                    <ol class="options-list" id="q2_2_list">
+                        <li class="correct-option">TRUE</li>
+                        <li>FALSE</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q2_2_list', this)">Show Answer</button>
+                </div>
+
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">3. Your life expectancy depends on where you live.</div>
+                    <ol class="options-list" id="q2_3_list">
+                        <li class="correct-option">TRUE</li>
+                        <li>FALSE</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q2_3_list', this)">Show Answer</button>
+                </div>
+
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">4. New Zealand has a lower life expectancy than the UK.</div>
+                    <ol class="options-list" id="q2_4_list">
+                        <li>TRUE</li>
+                        <li class="correct-option">FALSE</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q2_4_list', this)">Show Answer</button>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">Question 3: ANSWER according to the text.</div>
+                
+                <div class="question-text" style="font-weight: normal; margin-bottom: 5px;">a) Which theories does the writer discount because they're difficult to prove?</div>
+                <button onclick="toggleAnswer('q3_1', this)">Show Answer</button>
+                <div class="answer" id="q3_1">The theories that men worked more physical and dangerous jobs and that men were less likely to develop healthy habits.</div>
+
+                <div class="question-text" style="font-weight: normal; margin-top: 20px; margin-bottom: 5px;">b) What do countries which rank lower in CIA's rankings have in common?</div>
+                <button onclick="toggleAnswer('q3_2', this)">Show Answer</button>
+                <div class="answer" id="q3_2">They tend to be those that have wars or are very poor.</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Vocabulary (Questions 4-5)</h2>
+
+            <div class="question-block">
+                <div class="question-title">Question 4: Choose the options that best complete the text.</div>
+                
+                <div class="article-box">
+                    Our body is a truly amazing machine! Let's start with your heart. It's a powerful muscle that works all the time. Your heart pumps (0) blood around your body with every (1) ____. This blood carries (2) ____ to all your cells. When you (3) ____, you fill your (4) ____ with air. There, the oxygen is taken from the air and put into your blood. The (5) ____ is the framework of your body. It's made up of (6) ____ and it helps you stand up straight. Your (7) ____ are attached to your bones and help you move. Your (8) ____ is the largest organ in your body and it protects you from the outside world. Think about your mouth. Your (9) ____ helps you taste food. And inside your body, especially in your stomach, there are tiny living things called (10) ____. Some of these are good for you and help you digest your food.
+                </div>
+
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">1.</div>
+                    <ol class="options-list" id="q4_1_list">
+                        <li class="correct-option">beat</li>
+                        <li>brain</li>
+                        <li>sense</li>
+                        <li>backbone</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q4_1_list', this)">Show Answer</button>
+                </div>
+                
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">2.</div>
+                    <ol class="options-list" id="q4_2_list">
+                        <li>fever</li>
+                        <li>headache</li>
+                        <li>patient</li>
+                        <li class="correct-option">oxygen</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q4_2_list', this)">Show Answer</button>
+                </div>
+                
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">3.</div>
+                    <ol class="options-list" id="q4_3_list">
+                        <li>heart</li>
+                        <li class="correct-option">breathe</li>
+                        <li>die</li>
+                        <li>disease</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q4_3_list', this)">Show Answer</button>
+                </div>
+                
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">4.</div>
+                    <ol class="options-list" id="q4_4_list">
+                        <li>touch</li>
+                        <li>blood</li>
+                        <li class="correct-option">lungs</li>
+                        <li>sleep</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q4_4_list', this)">Show Answer</button>
+                </div>
+                
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">5.</div>
+                    <ol class="options-list" id="q4_5_list">
+                        <li>head</li>
+                        <li>rib</li>
+                        <li class="correct-option">skeleton</li>
+                        <li>skin</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q4_5_list', this)">Show Answer</button>
+                </div>
+
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">6.</div>
+                    <ol class="options-list" id="q4_6_list">
+                        <li class="correct-option">bones</li>
+                        <li>hearts</li>
+                        <li>fingers</li>
+                        <li>kidneys</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q4_6_list', this)">Show Answer</button>
+                </div>
+
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">7.</div>
+                    <ol class_slist" id="q4_7_list">
+                        <li class="correct-option">muscles</li>
+                        <li>hair</li>
+                        <li>back</li>
+                        <li>bloodstream</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q4_7_list', this)">Show Answer</button>
+                </div>
+
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">8.</div>
+                    <ol class="options-list" id="q4_8_list">
+                        <li>stomach</li>
+                        <li>liver</li>
+                        <li>spleen</li>
+                        <li class="correct-option">skin</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q4_8_list', this)">Show Answer</button>
+                </div>
+
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">9.</div>
+                    <ol class="options-list" id="q4_9_list">
+                        <li>teeth</li>
+                        <li class="correct-option">tongue</li>
+                        <li>bladder</li>
+                        <li>tonsils</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q4_9_list', this)">Show Answer</button>
+                </div>
+
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-text">10.</div>
+                    <ol class="options-list" id="q4_10_list">
+                        <li>intestines</li>
+                        <li>viruses</li>
+                        <li class="correct-option">bacteria</li>
+                        <li>heartburn</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q4_10_list', this)">Show Answer</button>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">Question 5: Use the words from the box to REWRITE the sentences...</div>
+                <div class="word-bank" style="column-count: 1;">
+                    hang out | put off | run out of | move up | is looking forward to
+                </div>
+                
+                <div class="original-sentence">1. The trip was delayed due to the heavy rain forecast.</div>
+                <button onclick="toggleAnswer('q5_1', this)">Show Answer</button>
+                <div class="answer" id="q5_1">The trip was <b>put off</b> due to the heavy rain forecast.</div>
+                
+                <div class="original-sentence" style="margin-top: 20px;">2. I like to spend some time at the mall with my friends.</div>
+                <button onclick="toggleAnswer('q5_2', this)">Show Answer</button>
+                <div class="answer" id="q5_2">I like to <b>hang out</b> at the mall with my friends.</div>
+                
+                <div class="original-sentence" style="margin-top: 20px;">3. We'll have to reschedule the flight earlier if we want to get there for the wedding.</div>
+                <button onclick="toggleAnswer('q5_3', this)">Show Answer</button>
+                <div class="answer" id="q5_3">We'll have to <b>move up</b> the flight if we want to get there for the wedding.</div>
+                
+                <div class="original-sentence" style="margin-top: 20px;">4. Jeremy can't wait for his birthday party this weekend.</div>
+                <button onclick="toggleAnswer('q5_4', this)">Show Answer</button>
+                <div class="answer" id="q5_4">Jeremy <b>is looking forward to</b> his birthday party this weekend.</div>
+                
+                <div class="original-sentence" style="margin-top: 20px;">5. Madeline had to go to the grocery store because she had used all the eggs from the fridge.</div>
+                <button onclick="toggleAnswer('q5_5', this)">Show Answer</button>
+                <div class="answer" id="q5_5">Madeline had to go to the grocery store because she had <b>run out of</b> eggs from the fridge.</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Use of English (Questions 6-7)</h2>
+
+            <div class="question-block">
+                <div class="question-title">Question 6: MATCH the sentences halves.</div>
+
+                <div class="word-bank" style="font-family: Arial, sans-serif; font-size: 1em; line-height: 1.8; float: left; width: 45%; margin-right: 15px; column-count: 1;">
+                    1. If you freeze water,<br>
+                    2. If it rains tomorrow,<br>
+                    3. Tell Mark I said "Hi!"<br>
+                    4. You won't pass the test<br>
+                    5. If the baby cries,
+                </div>
+
+                <div style="width: 50%; float: left;">
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_1', this)">Show</button><span id="q6_1" class="inline-answer">4</span>&nbsp;) unless you study.</div>
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_2', this)">Show</button><span id="q6_2" class="inline-answer">3</span>&nbsp;) if you see him.</div>
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_3', this)">Show</button><span id="q6_3" class="inline-answer">5</span>&nbsp;) she is probably hungry.</div>
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_4', this)">Show</button><span id="q6_4" class="inline-answer">1</span>&nbsp;) it turns into ice.</div>
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_5', this)">Show</button><span id="q6_5" class="inline-answer">2</span>&nbsp;) we will cancel the picnic.</div>
+                </div>
+                <div style="clear: both;"></div> </div>
+
+            <div class="question-block">
+                <div class="question-title">Question 7: COMPLETE the sentences...</div>
+                
+                <div class="question-line">1. If I had a lot of money, I <span class="gap">________</span> (travel) the world. <button class="inline-btn" onclick="revealInline('q7_1', this)">Show</button> <span id="q7_1" class="inline-answer">would travel</span></div>
+                <div class="question-line">2. They wouldn't have missed the train if they <span class="gap">________</span> (leave) earlier. <button class="inline-btn" onclick="revealInline('q7_2', this)">Show</button> <span id="q7_2" class="inline-answer">had left</span></div>
+                <div class="question-line">3. She would be happier if she <span class="gap">________</span> (not work) so much. <button class="inline-btn" onclick="revealInline('q7_3', this)">Show</button> <span id="q7_3" class="inline-answer">didn't work / did not work</span></div>
+                <div class="question-line">4. If we <span class="gap">________</span> (live) closer to the beach, we would go swimming every day. <button class="inline-btn" onclick="revealInline('q7_4', this)">Show</button> <span id="q7_4" class="inline-answer">lived</span></div>
+                <div class="question-line">5. If I <span class="gap">________</span> (know) you were coming, I would have baked a cake. <button class="inline-btn" onclick="revealInline('q7_5', this)">Show</button> <span id="q7_5" class="inline-answer">had known</span></div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // === For Multiple Choice (Q1, Q2, Q4) ===
+        function toggleHighlight(listId, buttonElement) {
+            var list = document.getElementById(listId);
+            var isRevealed = list.classList.toggle('revealed');
+            
+            if (isRevealed) {
+                buttonElement.textContent = 'Hide Answer';
+            } else {
+                buttonElement.textContent = 'Show Answer';
+            }
+        }
+
+        // === For Subjective/Block (Q3, Q5) ===
+        function toggleAnswer(answerId, buttonElement) {
+            var answerElement = document.getElementById(answerId);
+            var currentDisplay = window.getComputedStyle(answerElement).display;
+
+            if (currentDisplay === 'none') {
+                answerElement.style.display = 'block';
+                buttonElement.textContent = 'Hide Answer';
+            } else {
+                answerElement.style.display = 'none';
+                buttonElement.textContent = 'Show Answer';
+            }
+        }
+
+        // === For One-by-one (Q6, Q7) ===
+        function revealInline(spanId, buttonElement) {
+            var answerSpan = document.getElementById(spanId);
+            answerSpan.style.display = 'inline'; // Show the answer
+            buttonElement.style.display = 'none'; // Hide the button
+            
+            // This is for the matching questions (Q6)
+            var parentDiv = buttonElement.parentNode;
+            if (parentDiv && parentDiv.classList.contains('question-line')) {
+                parentDiv.innerHTML = parentDiv.innerHTML.replace('(&nbsp;', '(').replace('&nbsp;)', ')');
+            }
+        }
+    </script>
+
+</body>
+</html>
